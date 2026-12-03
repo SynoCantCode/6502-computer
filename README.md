@@ -5,10 +5,3 @@ A W65C02 computer on breadboards: 32 KB of RAM, a 32 KB EEPROM, a 6522 VIA, a 20
 ## Documentation
 
 - [Project documentation](docs/6502-computer-documentation.pdf) (PDF): hardware, memory map, address decoding, the ROM monitor, the assembler, the debugging tools, the hard problems and photos
-
-## Folders
-
-- hardware
-- software
-
-Both are empty for now.
