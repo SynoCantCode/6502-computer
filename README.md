@@ -1,6 +1,10 @@
 # 6502 Computer
 
-Coming later.
+A W65C02 computer on breadboards: 32 KB of RAM, a 32 KB EEPROM, a 6522 VIA, a 20x2 LCD, a PS/2 keyboard and its own ROM monitor, plus home-made bus monitors to debug it. The project finished on 5 October 2026.
+
+## Documentation
+
+- [Project documentation](docs/6502-computer-documentation.pdf) (PDF): hardware, memory map, address decoding, the ROM monitor, the assembler, the debugging tools, the hard problems and photos
 
 ## Folders
 
